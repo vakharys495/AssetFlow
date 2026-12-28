@@ -1,0 +1,15 @@
+@model AssetViewModel
+@{ ViewData["Title"] = "Create Asset";}
+
+<h1>Create Asset</h1>
+<form>
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Category" class="form-label"></label>
+        <input asp-for="Category" class="form-control" />
+    </div>
+    <button type="button' class="btn btn-primary" disabled>Save (coming later)</button>
+    </form>
